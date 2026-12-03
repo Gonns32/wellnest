@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f2f2ef">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="Track your daily nutrition, movement, and wellness with Wellnest.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./utilities.css">
+<link rel="stylesheet" href="./style.css">
+<title>Wellnest — Daily Wellness</title>
+</head>
+<body>
+<div class="device">
+<aside class="sidebar" aria-label="Desktop navigation">
+<a class="brand" href="#today">wellnest</a>
+<nav id="desktop-navigation" aria-label="Desktop tabs"></nav>
+<button class="install-link" data-action="install" type="button" hidden><span data-install-label>Install as app</span></button>
+<a class="sidebar-profile" href="#settings"><strong id="sidebar-name"></strong><span>Personal plan</span></a>
+</aside>
+<header class="mobile-header">
+<a href="#today" class="brand">wellnest</a>
+<div class="header-actions"><button class="install-compact" data-action="install" type="button" hidden aria-label="Install as app">Install</button><button class="icon-button" data-action="reminders" aria-label="Reminders" data-icon="bell"></button><a class="avatar" href="#settings" aria-label="Settings">A</a></div>
+</header>
+<div class="content">
+<div id="alerts" aria-live="polite"></div>
+<main id="view"></main>
+</div>
+<nav aria-label="Main navigation" id="navigation"></nav>
+</div>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
